@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Unit Convertor</title>
+</head>
+<body>
+    <div class="container">
+        <div class="main-container">
+            <h2 class="heading">Unit Convertor</h2>
+            <div class="quantity-box">
+                <label for="select-quantity">Select Quantity</label>
+                <select class="quantity" id="quantity">
+                    <option value="" disabled>Selected Quantity</option>
+                    <option value="mass" selected>Mass</option>
+                    <option value="length">Length</option>
+                    <option value="energy">Energy</option>
+                    <option value="pressure">Pressure</option>
+                    <option value="frequency">Frequency</option>
+                    <option value="temperature">Temperature</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <input type="number" id="user-input" placeholder="Enter a number" value="1">
+            </div>
+
+            <div class="dropdown">
+                <div class="fromTo">
+                    <label for="from">From</label>
+                    <div class="select-container">
+                        <select class="fromTo" id="from"></select>
+                    </div>
+                </div>
+
+                <div class="icon-box"><i class="fa-solid fa-arrow-right-arrow-left" id="arrow"></i></div>
+
+                <div class="toUnit">
+                    <label for="toUnit">To</label>
+                    <div class="select-container">
+                        <select class="toUnit" id="toUnit"></select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="loader-container" id="loader-container">
+                <div class="loader" id="loader"></div>
+            </div>
+
+            <div class="msg" id="msg">0.0</div>
+            <button class="convert-btn" id="convert-btn">Convert</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
